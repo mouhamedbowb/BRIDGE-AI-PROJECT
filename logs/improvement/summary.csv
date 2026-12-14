@@ -1,0 +1,11 @@
+metric,method,mean,std,seed0,seed1,seed2
+deletion_auc,random,0.5351,0.0586,0.5936,0.4763,0.5353
+deletion_auc,as_published,0.3204,0.0601,0.2759,0.2966,0.3887
+deletion_auc,baseline_bypass,0.3556,0.0831,0.3265,0.2909,0.4493
+deletion_auc,proposed_gates,0.2174,0.0433,0.186,0.1995,0.2669
+insertion_auc,random,0.531,0.0624,0.596,0.4716,0.5254
+insertion_auc,as_published,0.8571,0.0041,0.8574,0.8528,0.861
+insertion_auc,baseline_bypass,0.843,0.0346,0.8599,0.8659,0.8031
+insertion_auc,proposed_gates,0.9265,0.0126,0.9172,0.9213,0.9408
+accuracy,classifier (same for all),93.242,1.6053,92.6027,95.0685,92.0548
+f1_macro,classifier (same for all),86.695,3.0506,84.7342,90.2096,85.1411

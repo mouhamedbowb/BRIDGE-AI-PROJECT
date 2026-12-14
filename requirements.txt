@@ -1,0 +1,10 @@
+# Versions recorded by the Kaggle runs (logs/baseline/run_info.txt, logs/improvement/environment.json,
+# logs/week7/environment.json). numpy, pandas and matplotlib versions were not recorded by the runs.
+torch==2.11.0
+torchvision==0.26.0
+scikit-learn==1.6.1
+scipy==1.16.3
+zennit==1.0.0
+numpy
+pandas
+matplotlib

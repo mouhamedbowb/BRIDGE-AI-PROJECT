@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-28T21:45:57",
+  "commit": "93f721c411e5f46e2176030fecd2f6ecc56041ce",
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "gpu": "Tesla T4",
+  "torchvision": "0.26.0+cu130",
+  "sklearn": "1.6.1"
+}

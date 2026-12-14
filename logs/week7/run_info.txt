@@ -1,0 +1,24 @@
+Week 7 run: ablation A1, robustness R1/R2, per-image bypass predictions
+
+Kaggle notebook: lamjed001/bridge-ai-week7-ablation-robustness, version 1 (status: complete)
+Notebook in this repository: evaluation/ablation_robustness.ipynb
+Input: output of lamjed001/bridge-ai-baseline-reproduction, version 3 (checkpoints seeds 0, 1, 2 and processed_data/test)
+Started: 2026-12-04T18:46:54 (UTC, Kaggle clock)
+Duration: 36.8 min (seed 0), 36.0 min (seed 1), 36.0 min (seed 2); about 1 h 49 min in total
+
+Environment (environment.json): commit 93f721c411e5f46e2176030fecd2f6ecc56041ce, python 3.13.16,
+torch 2.11.0+cu130, torchvision 0.26.0+cu130, sklearn 1.6.1, scipy 1.16.3, zennit 1.0.0, GPU Tesla T4
+
+Settings: A1 = plain LRP through the full CBAM-VGG16 (scales not frozen, one copy of each channel MLP per call);
+R1 = removed patches replaced by a Gaussian blur of the image (kernel 31, sigma 10, our choice), 16x16 patches;
+R2 = 8x8 patches (16 per step) and 32x32 patches (1 per step), ImageNet mean colour; 50 points per curve everywhere.
+
+Controls (week7_controls.csv): logits of the proposed and A1 networks equal the model's (max abs difference 0.0);
+accuracy equal to the baseline run for every seed.
+Check (week7_check_vs_weeks56.csv): labels and predictions identical to the weeks 5-6 run; deletion and insertion
+AUCs of the first 32 images of every seed, original setting, identical to the weeks 5-6 run (max abs difference 0.0).
+
+Files from the run (Kaggle Output tab, folder week7/, downloaded unchanged): environment.json, seed{0,1,2}_week7.json,
+seed{0,1,2}_week7_per_image.npz, week7_summary.csv, week7_paired_tests.csv, week7_controls.csv.
+Files computed from the logged runs by evaluation/week7_analysis.py (no GPU): error_analysis_*.csv,
+week7_check_vs_weeks56.csv, week7_ablation_A1_tests.csv, week7_gain_by_bypass_agreement.csv, figures/*.png.

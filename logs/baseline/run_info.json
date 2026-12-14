@@ -1,0 +1,22 @@
+{
+  "deviations": [
+    "added imports: torch.nn.functional as F, torchvision.datasets, torch.utils.data.DataLoader",
+    "added training seeds and deterministic cuDNN"
+  ],
+  "data": {
+    "n_labelled_images": 1821,
+    "n_train": 1456,
+    "n_test_split": 365,
+    "class_counts_total": {
+      "rust": 622,
+      "scab": 592,
+      "healthy": 516,
+      "multiple_diseases": 91
+    }
+  },
+  "paper_table1_apple": {
+    "total": 3644,
+    "train": 2921,
+    "test": 723
+  }
+}

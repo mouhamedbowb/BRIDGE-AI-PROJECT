@@ -1,0 +1,29 @@
+Improvement run: LRP through the CBAM gates vs the authors' bypass
+
+Kaggle notebook: lamjed001/bridge-ai-improvement-lrp-gates, version 8 (status: complete)
+Input: output of lamjed001/bridge-ai-baseline-reproduction, version 3 (checkpoints seeds 0, 1, 2 and processed_data/test)
+Started: 2026-12-02T22:16:15 (UTC, Kaggle clock)
+Duration: 17.1 min (seed 0), 16.6 min (seed 1), 16.6 min (seed 2); about 51 min in total
+
+Environment (environment.json of the run):
+  commit 93f721c411e5f46e2176030fecd2f6ecc56041ce
+  python 3.13.16, torch 2.11.0+cu130, torchvision 0.26.0+cu130, sklearn 1.6.1, scipy 1.16.3, zennit 1.0.0
+  GPU Tesla T4
+
+Test set: 365 images (healthy 103, multiple_diseases 18, rust 125, scab 119)
+Perturbation: 196 patches of 16x16, 4 per step, 50 points per curve, replacement value 0 in normalised space
+
+Controls:
+  logits of the proposed network vs model(x): max abs difference 0.0 for every seed
+  accuracy and macro-F1 identical to the baseline run for every seed
+
+All files in this folder are the output of version 8 (Kaggle Output tab, folder improvement/),
+downloaded unchanged. summary.csv is rounded to 4 decimals by the notebook itself; paired_tests.csv,
+controls.csv and the per-image arrays (seed{0,1,2}_per_image.npz) are at full precision.
+
+Run history (failed versions, no results):
+  v2: Internet off, git clone failed
+  v4, v5: input not attached, /kaggle/input empty
+  v6: Zennit's BatchNorm canonizer sets eps=0 in the spatial-gate BatchNorm; torch 2.11 rejects eps=0.
+      Fixed in v7 by computing the gate scales on the unmodified model before LRP (they are constants
+      under the gate rule, so the method is unchanged). Seed 0 controls in v6 were identical to v8.

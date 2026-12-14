@@ -1,0 +1,33 @@
+{
+  "seed": 1,
+  "n_images": 365,
+  "control": {
+    "accuracy": 95.06849315068493,
+    "baseline_run_accuracy": 95.068,
+    "max_abs_logit_diff_proposed_vs_model": 0.0,
+    "max_abs_logit_diff_naive_vs_model": 0.0,
+    "agreement_bypass_vs_model_%": 78.08219178082192
+  },
+  "deletion_auc_mean": {
+    "A1_naive": 0.5218544378021911,
+    "R1_blur_random": 0.7018980996453599,
+    "R1_blur_baseline_bypass": 0.3477809865206276,
+    "R1_blur_proposed_gates": 0.23712643540961897,
+    "R2_p8_baseline_bypass": 0.26604460560499804,
+    "R2_p8_proposed_gates": 0.17663757509411607,
+    "R2_p32_baseline_bypass": 0.3360863917417926,
+    "R2_p32_proposed_gates": 0.24086829151269304
+  },
+  "insertion_auc_mean": {
+    "A1_naive": 0.625004810564322,
+    "R1_blur_random": 0.7089392653143365,
+    "R1_blur_baseline_bypass": 0.9153190028203064,
+    "R1_blur_proposed_gates": 0.9717134131960673,
+    "R2_p8_baseline_bypass": 0.8338929118843723,
+    "R2_p8_proposed_gates": 0.8860137447102429,
+    "R2_p32_baseline_bypass": 0.8903116258499149,
+    "R2_p32_proposed_gates": 0.9498299285157086
+  },
+  "relevance_sum_mean_naive": 0.6959367720206102,
+  "minutes": 36.0
+}

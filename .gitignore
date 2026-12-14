@@ -1,0 +1,8 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# data and checkpoints are not committed (see README, Data)
+*.pth
+plant-pathology-2020-fgvc7/

@@ -1,0 +1,81 @@
+{
+  "accuracy": 92.6027397260274,
+  "precision_weighted": 92.63283232777131,
+  "recall_weighted": 92.6027397260274,
+  "f1_weighted": 92.60963791561304,
+  "precision_macro": 84.69742508426043,
+  "recall_macro": 84.78454035335818,
+  "f1_macro": 84.73416440739301,
+  "auc_ovr_macro": 98.03435162177294,
+  "kappa": 0.8935354233735929,
+  "loss_mean": 0.49810145620634616,
+  "n_test": 365,
+  "confusion_matrix": [
+    [
+      98,
+      0,
+      1,
+      4
+    ],
+    [
+      2,
+      10,
+      2,
+      4
+    ],
+    [
+      0,
+      5,
+      120,
+      0
+    ],
+    [
+      6,
+      3,
+      0,
+      110
+    ]
+  ],
+  "seed": 0,
+  "split": "train.csv, stratified 80/20, random_state=42 (authors' protocol)",
+  "n_labelled_images": 1821,
+  "n_train": 1456,
+  "n_test_split": 365,
+  "class_counts_total": {
+    "rust": 622,
+    "scab": 592,
+    "healthy": 516,
+    "multiple_diseases": 91
+  },
+  "class_names": [
+    "healthy",
+    "multiple_diseases",
+    "rust",
+    "scab"
+  ],
+  "epochs": 20,
+  "train_minutes": 22.2,
+  "epoch_log": [
+    "Epoch [1/20], Loss: 55.4601, Accuracy: 38.39%",
+    "Epoch [2/20], Loss: 29.6678, Accuracy: 76.85%",
+    "Epoch [3/20], Loss: 16.3441, Accuracy: 86.74%",
+    "Epoch [4/20], Loss: 13.7670, Accuracy: 90.52%",
+    "Epoch [5/20], Loss: 8.1656, Accuracy: 94.02%",
+    "Epoch [6/20], Loss: 4.7172, Accuracy: 96.36%",
+    "Epoch [7/20], Loss: 3.6578, Accuracy: 96.98%",
+    "Epoch [8/20], Loss: 3.6725, Accuracy: 96.84%",
+    "Epoch [9/20], Loss: 2.8491, Accuracy: 97.53%",
+    "Epoch [10/20], Loss: 1.5175, Accuracy: 98.97%",
+    "Epoch [11/20], Loss: 3.0185, Accuracy: 97.87%",
+    "Epoch [12/20], Loss: 1.6702, Accuracy: 98.70%",
+    "Epoch [13/20], Loss: 0.3454, Accuracy: 99.66%",
+    "Epoch [14/20], Loss: 0.6143, Accuracy: 99.52%",
+    "Epoch [15/20], Loss: 4.4892, Accuracy: 97.05%",
+    "Epoch [16/20], Loss: 1.8177, Accuracy: 98.76%",
+    "Epoch [17/20], Loss: 1.2596, Accuracy: 99.24%",
+    "Epoch [18/20], Loss: 0.0813, Accuracy: 100.00%",
+    "Epoch [19/20], Loss: 0.0191, Accuracy: 100.00%",
+    "Epoch [20/20], Loss: 0.0096, Accuracy: 100.00%"
+  ],
+  "classification_report": "                   precision    recall  f1-score   support\n\n          healthy     0.9245    0.9515    0.9378       103\nmultiple_diseases     0.5556    0.5556    0.5556        18\n             rust     0.9756    0.9600    0.9677       125\n             scab     0.9322    0.9244    0.9283       119\n\n         accuracy                         0.9260       365\n        macro avg     0.8470    0.8478    0.8473       365\n     weighted avg     0.9263    0.9260    0.9261       365\n"
+}

@@ -1,0 +1,33 @@
+{
+  "seed": 1,
+  "n_images": 365,
+  "control": {
+    "accuracy": 95.06849315068493,
+    "f1_macro": 90.20964496610047,
+    "baseline_run_accuracy_f1_macro": [
+      95.068,
+      90.21
+    ],
+    "max_abs_logit_diff_proposed_vs_model": 0.0,
+    "agreement_bypass_vs_model_%": 78.08219178082192,
+    "agreement_as_published_vs_model_%": 77.8082191780822
+  },
+  "deletion_auc_mean": {
+    "random": 0.4762769458509267,
+    "as_published": 0.29664540489344565,
+    "baseline_bypass": 0.2908794304611136,
+    "proposed_gates": 0.19949913296771987
+  },
+  "insertion_auc_mean": {
+    "random": 0.4716134212247721,
+    "as_published": 0.8527764106705172,
+    "baseline_bypass": 0.865879796455576,
+    "proposed_gates": 0.9213146072544464
+  },
+  "relevance_sum_mean": {
+    "as_published": 0.8795435358400214,
+    "baseline_bypass": 0.9573444616304685,
+    "proposed_gates": 0.6085719786278189
+  },
+  "minutes": 16.6
+}

@@ -1,0 +1,13 @@
+seed,method,metric,n,max_abs_diff
+0,baseline_bypass,del,32,0.0
+0,baseline_bypass,ins,32,0.0
+0,proposed_gates,del,32,0.0
+0,proposed_gates,ins,32,0.0
+1,baseline_bypass,del,32,0.0
+1,baseline_bypass,ins,32,0.0
+1,proposed_gates,del,32,0.0
+1,proposed_gates,ins,32,0.0
+2,baseline_bypass,del,32,0.0
+2,baseline_bypass,ins,32,0.0
+2,proposed_gates,del,32,0.0
+2,proposed_gates,ins,32,0.0
